@@ -320,3 +320,7 @@ The suite covers ECA rule 90 as neighbor XOR, rule 30 truth tables, Life blinker
 - Add PDE or fluid simulators where exact steps are expensive enough for surrogate acceleration to matter.
 - Replace the direct local CNN with neural operators or latent dynamics for smoother physical fields.
 - Study active data collection: use the atlas to decide which rules or regions deserve more simulation.
+
+## License
+
+Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
