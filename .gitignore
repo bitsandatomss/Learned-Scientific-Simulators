@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.pytest_tmp*/
+.ruff_cache/
+.venv/
+results/**/models/
+results/**/*.pt
+results/**/*.pth
+.DS_Store

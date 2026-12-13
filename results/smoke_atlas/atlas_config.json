@@ -1,0 +1,54 @@
+{
+  "system": "eca",
+  "rules": [
+    30,
+    90
+  ],
+  "mode": "general",
+  "train_n": 8,
+  "val_n": 4,
+  "test_n": 4,
+  "steps": 16,
+  "size": 31,
+  "train_density": [
+    0.25,
+    0.75
+  ],
+  "test_density": [
+    0.25,
+    0.75
+  ],
+  "seed": 0,
+  "model": {
+    "arch": "conv",
+    "hidden": 64,
+    "depth": 3,
+    "kernel": 5,
+    "rule_embedding": 64,
+    "dropout": 0.0,
+    "groups": 4
+  },
+  "train": {
+    "epochs": 2,
+    "batch_size": 64,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "rollout_k": 6,
+    "batches_per_epoch": 2,
+    "grad_clip": 1.0,
+    "device": "cpu",
+    "seed": 0,
+    "val_every": 5,
+    "log_every": 10
+  },
+  "horizons": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "device": "cpu",
+  "out_dir": "results/smoke_atlas",
+  "save_models": false
+}

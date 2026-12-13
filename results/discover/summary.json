@@ -1,0 +1,44 @@
+{
+  "verified_rules": 1,
+  "distinct_histories": 1,
+  "search_steps": 13824,
+  "export_replay_steps": 36,
+  "trials": [
+    {
+      "trial": 0,
+      "method": "guided",
+      "hits": 0,
+      "first": null
+    },
+    {
+      "trial": 0,
+      "method": "random",
+      "hits": 0,
+      "first": null
+    },
+    {
+      "trial": 1,
+      "method": "guided",
+      "hits": 0,
+      "first": null
+    },
+    {
+      "trial": 1,
+      "method": "random",
+      "hits": 0,
+      "first": null
+    },
+    {
+      "trial": 2,
+      "method": "guided",
+      "hits": 0,
+      "first": null
+    },
+    {
+      "trial": 2,
+      "method": "random",
+      "hits": 1,
+      "first": 34
+    }
+  ]
+}

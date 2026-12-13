@@ -1,0 +1,8 @@
+{
+  "rule": "B36/S238",
+  "reference": "B36/S23",
+  "matched_through_36": true,
+  "matched_through_84": true,
+  "eight_exact": true,
+  "holdout_steps": 168
+}

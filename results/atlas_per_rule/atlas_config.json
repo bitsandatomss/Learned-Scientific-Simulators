@@ -1,0 +1,67 @@
+{
+  "system": "eca",
+  "rules": [
+    30,
+    90,
+    110,
+    54,
+    86,
+    105,
+    184,
+    250
+  ],
+  "mode": "per-rule",
+  "train_n": 20,
+  "val_n": 8,
+  "test_n": 10,
+  "steps": 40,
+  "size": 63,
+  "ood_size": 127,
+  "train_density": [
+    0.25,
+    0.75
+  ],
+  "test_density": [
+    0.25,
+    0.75
+  ],
+  "ood_density": [
+    0.1,
+    0.9
+  ],
+  "seed": 0,
+  "model": {
+    "arch": "conv",
+    "hidden": 64,
+    "depth": 3,
+    "kernel": 5,
+    "rule_embedding": 0,
+    "dropout": 0.0,
+    "groups": 4
+  },
+  "train": {
+    "epochs": 30,
+    "batch_size": 64,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "rollout_k": 6,
+    "batches_per_epoch": 12,
+    "grad_clip": 1.0,
+    "device": "auto",
+    "seed": 0,
+    "val_every": 6,
+    "log_every": 10
+  },
+  "horizons": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    40
+  ],
+  "device": "auto",
+  "out_dir": "results/atlas_per_rule",
+  "save_models": false
+}

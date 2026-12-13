@@ -1,0 +1,564 @@
+{
+  "best_score": 0.8728389033564814,
+  "best_epoch": 60,
+  "elapsed_seconds": 146.5264019000001,
+  "epochs": 60,
+  "device": "cuda",
+  "metadata": {
+    "mode": "general",
+    "rules": [
+      "ECA rule 0 (null)",
+      "ECA rule 1",
+      "ECA rule 2",
+      "ECA rule 3",
+      "ECA rule 4",
+      "ECA rule 5",
+      "ECA rule 6",
+      "ECA rule 7",
+      "ECA rule 8",
+      "ECA rule 9",
+      "ECA rule 10",
+      "ECA rule 11",
+      "ECA rule 12",
+      "ECA rule 13",
+      "ECA rule 14",
+      "ECA rule 15",
+      "ECA rule 16",
+      "ECA rule 17",
+      "ECA rule 18",
+      "ECA rule 19",
+      "ECA rule 20",
+      "ECA rule 21",
+      "ECA rule 22",
+      "ECA rule 23",
+      "ECA rule 24",
+      "ECA rule 25",
+      "ECA rule 26",
+      "ECA rule 27",
+      "ECA rule 28",
+      "ECA rule 29",
+      "ECA rule 30 (chaotic)",
+      "ECA rule 31",
+      "ECA rule 32",
+      "ECA rule 33",
+      "ECA rule 34",
+      "ECA rule 35",
+      "ECA rule 36",
+      "ECA rule 37",
+      "ECA rule 38",
+      "ECA rule 39",
+      "ECA rule 40",
+      "ECA rule 41",
+      "ECA rule 42",
+      "ECA rule 43",
+      "ECA rule 44",
+      "ECA rule 45",
+      "ECA rule 46",
+      "ECA rule 47",
+      "ECA rule 48",
+      "ECA rule 49",
+      "ECA rule 50",
+      "ECA rule 51",
+      "ECA rule 52",
+      "ECA rule 53",
+      "ECA rule 54 (complex)",
+      "ECA rule 55",
+      "ECA rule 56",
+      "ECA rule 57",
+      "ECA rule 58",
+      "ECA rule 59",
+      "ECA rule 60",
+      "ECA rule 61",
+      "ECA rule 62",
+      "ECA rule 63",
+      "ECA rule 64",
+      "ECA rule 65",
+      "ECA rule 66",
+      "ECA rule 67",
+      "ECA rule 68",
+      "ECA rule 69",
+      "ECA rule 70",
+      "ECA rule 71",
+      "ECA rule 72",
+      "ECA rule 73",
+      "ECA rule 74",
+      "ECA rule 75",
+      "ECA rule 76",
+      "ECA rule 77",
+      "ECA rule 78",
+      "ECA rule 79",
+      "ECA rule 80",
+      "ECA rule 81",
+      "ECA rule 82",
+      "ECA rule 83",
+      "ECA rule 84",
+      "ECA rule 85",
+      "ECA rule 86",
+      "ECA rule 87",
+      "ECA rule 88",
+      "ECA rule 89",
+      "ECA rule 90 (nested)",
+      "ECA rule 91",
+      "ECA rule 92",
+      "ECA rule 93",
+      "ECA rule 94",
+      "ECA rule 95",
+      "ECA rule 96",
+      "ECA rule 97",
+      "ECA rule 98",
+      "ECA rule 99",
+      "ECA rule 100",
+      "ECA rule 101",
+      "ECA rule 102",
+      "ECA rule 103",
+      "ECA rule 104",
+      "ECA rule 105",
+      "ECA rule 106",
+      "ECA rule 107",
+      "ECA rule 108",
+      "ECA rule 109",
+      "ECA rule 110 (complex)",
+      "ECA rule 111",
+      "ECA rule 112",
+      "ECA rule 113",
+      "ECA rule 114",
+      "ECA rule 115",
+      "ECA rule 116",
+      "ECA rule 117",
+      "ECA rule 118",
+      "ECA rule 119",
+      "ECA rule 120",
+      "ECA rule 121",
+      "ECA rule 122",
+      "ECA rule 123",
+      "ECA rule 124 (complex)",
+      "ECA rule 125",
+      "ECA rule 126",
+      "ECA rule 127",
+      "ECA rule 128",
+      "ECA rule 129",
+      "ECA rule 130",
+      "ECA rule 131",
+      "ECA rule 132",
+      "ECA rule 133",
+      "ECA rule 134",
+      "ECA rule 135",
+      "ECA rule 136",
+      "ECA rule 137 (complex)",
+      "ECA rule 138",
+      "ECA rule 139",
+      "ECA rule 140",
+      "ECA rule 141",
+      "ECA rule 142",
+      "ECA rule 143",
+      "ECA rule 144",
+      "ECA rule 145",
+      "ECA rule 146",
+      "ECA rule 147",
+      "ECA rule 148",
+      "ECA rule 149",
+      "ECA rule 150 (chaotic)",
+      "ECA rule 151",
+      "ECA rule 152",
+      "ECA rule 153",
+      "ECA rule 154",
+      "ECA rule 155",
+      "ECA rule 156",
+      "ECA rule 157",
+      "ECA rule 158",
+      "ECA rule 159",
+      "ECA rule 160",
+      "ECA rule 161",
+      "ECA rule 162",
+      "ECA rule 163",
+      "ECA rule 164",
+      "ECA rule 165",
+      "ECA rule 166",
+      "ECA rule 167",
+      "ECA rule 168",
+      "ECA rule 169",
+      "ECA rule 170",
+      "ECA rule 171",
+      "ECA rule 172",
+      "ECA rule 173",
+      "ECA rule 174",
+      "ECA rule 175",
+      "ECA rule 176",
+      "ECA rule 177",
+      "ECA rule 178",
+      "ECA rule 179",
+      "ECA rule 180",
+      "ECA rule 181",
+      "ECA rule 182",
+      "ECA rule 183",
+      "ECA rule 184 (traffic)",
+      "ECA rule 185",
+      "ECA rule 186",
+      "ECA rule 187",
+      "ECA rule 188",
+      "ECA rule 189",
+      "ECA rule 190",
+      "ECA rule 191",
+      "ECA rule 192",
+      "ECA rule 193 (complex)",
+      "ECA rule 194",
+      "ECA rule 195",
+      "ECA rule 196",
+      "ECA rule 197",
+      "ECA rule 198",
+      "ECA rule 199",
+      "ECA rule 200",
+      "ECA rule 201",
+      "ECA rule 202",
+      "ECA rule 203",
+      "ECA rule 204",
+      "ECA rule 205",
+      "ECA rule 206",
+      "ECA rule 207",
+      "ECA rule 208",
+      "ECA rule 209",
+      "ECA rule 210",
+      "ECA rule 211",
+      "ECA rule 212",
+      "ECA rule 213",
+      "ECA rule 214",
+      "ECA rule 215",
+      "ECA rule 216",
+      "ECA rule 217",
+      "ECA rule 218",
+      "ECA rule 219",
+      "ECA rule 220",
+      "ECA rule 221",
+      "ECA rule 222",
+      "ECA rule 223",
+      "ECA rule 224",
+      "ECA rule 225",
+      "ECA rule 226",
+      "ECA rule 227",
+      "ECA rule 228",
+      "ECA rule 229",
+      "ECA rule 230",
+      "ECA rule 231",
+      "ECA rule 232",
+      "ECA rule 233",
+      "ECA rule 234",
+      "ECA rule 235",
+      "ECA rule 236",
+      "ECA rule 237",
+      "ECA rule 238",
+      "ECA rule 239",
+      "ECA rule 240",
+      "ECA rule 241",
+      "ECA rule 242",
+      "ECA rule 243",
+      "ECA rule 244",
+      "ECA rule 245",
+      "ECA rule 246",
+      "ECA rule 247",
+      "ECA rule 248",
+      "ECA rule 249",
+      "ECA rule 250 (traffic)",
+      "ECA rule 251",
+      "ECA rule 252",
+      "ECA rule 253",
+      "ECA rule 254",
+      "ECA rule 255 (solid)"
+    ]
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6544087916612625,
+      "val_accuracy": {
+        "1": 0.6094757564484127,
+        "2": 0.6185360863095238,
+        "4": 0.6321614583333334,
+        "8": 0.6388501364087301,
+        "16": 0.6432679191468254,
+        "32": 0.6450737847222222
+      },
+      "val_score": 0.6312275235615079
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.5817985534667969
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.5761876434087754
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.5573458641767501
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.5422770410776139
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.5072853192687035
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.4816885456442833
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.44810732305049894
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.41902301609516146
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.3837954387068748
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.3639840066432953
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.3384081646800041,
+      "val_accuracy": {
+        "1": 0.7310345362103174,
+        "2": 0.7388780381944444,
+        "4": 0.7406141493055556,
+        "8": 0.7414046999007936,
+        "16": 0.7420557415674603,
+        "32": 0.7420789930555556
+      },
+      "val_score": 0.7393443597056878
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.32851723209023476
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.29845871925354006
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.2833319894969463
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.2754881665110588
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.25862099379301073
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.26970742270350456
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.24122016206383706
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.22825990468263627
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.23118770495057106
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.2197119750082493
+    },
+    {
+      "epoch": 23,
+      "train_loss": 0.2194957233965397
+    },
+    {
+      "epoch": 24,
+      "train_loss": 0.20533240735530853,
+      "val_accuracy": {
+        "1": 0.7827535962301587,
+        "2": 0.773863777281746,
+        "4": 0.7676478794642857,
+        "8": 0.7663225446428571,
+        "16": 0.7606026785714286,
+        "32": 0.7592695932539683
+      },
+      "val_score": 0.7684100115740741
+    },
+    {
+      "epoch": 25,
+      "train_loss": 0.18907045051455498
+    },
+    {
+      "epoch": 26,
+      "train_loss": 0.1965366445481777
+    },
+    {
+      "epoch": 27,
+      "train_loss": 0.19139785394072534
+    },
+    {
+      "epoch": 28,
+      "train_loss": 0.21574725359678268
+    },
+    {
+      "epoch": 29,
+      "train_loss": 0.18406160436570645
+    },
+    {
+      "epoch": 30,
+      "train_loss": 0.17915584594011308
+    },
+    {
+      "epoch": 31,
+      "train_loss": 0.17453595735132693
+    },
+    {
+      "epoch": 32,
+      "train_loss": 0.17696248851716517
+    },
+    {
+      "epoch": 33,
+      "train_loss": 0.15993856377899646
+    },
+    {
+      "epoch": 34,
+      "train_loss": 0.1524993609637022
+    },
+    {
+      "epoch": 35,
+      "train_loss": 0.15158746838569642
+    },
+    {
+      "epoch": 36,
+      "train_loss": 0.143524606525898,
+      "val_accuracy": {
+        "1": 0.8419596354166666,
+        "2": 0.8306129092261905,
+        "4": 0.8194211929563492,
+        "8": 0.8118334573412699,
+        "16": 0.8028506324404762,
+        "32": 0.7989133804563492
+      },
+      "val_score": 0.8175985346395502
+    },
+    {
+      "epoch": 37,
+      "train_loss": 0.14279119856655598
+    },
+    {
+      "epoch": 38,
+      "train_loss": 0.12403583638370037
+    },
+    {
+      "epoch": 39,
+      "train_loss": 0.11566588915884495
+    },
+    {
+      "epoch": 40,
+      "train_loss": 0.12298411056399346
+    },
+    {
+      "epoch": 41,
+      "train_loss": 0.1230135977268219
+    },
+    {
+      "epoch": 42,
+      "train_loss": 0.11119289919734002
+    },
+    {
+      "epoch": 43,
+      "train_loss": 0.10585996098816394
+    },
+    {
+      "epoch": 44,
+      "train_loss": 0.10174084845930338
+    },
+    {
+      "epoch": 45,
+      "train_loss": 0.10056527704000473
+    },
+    {
+      "epoch": 46,
+      "train_loss": 0.09869595672935247
+    },
+    {
+      "epoch": 47,
+      "train_loss": 0.09714853987097741
+    },
+    {
+      "epoch": 48,
+      "train_loss": 0.07980843931436539,
+      "val_accuracy": {
+        "1": 0.8752015128968254,
+        "2": 0.8704582093253969,
+        "4": 0.8662109375,
+        "8": 0.8601422991071429,
+        "16": 0.8526320684523809,
+        "32": 0.8477337549603174
+      },
+      "val_score": 0.8620631303736772
+    },
+    {
+      "epoch": 49,
+      "train_loss": 0.09395905937999487
+    },
+    {
+      "epoch": 50,
+      "train_loss": 0.08970835711807013
+    },
+    {
+      "epoch": 51,
+      "train_loss": 0.07974856700748205
+    },
+    {
+      "epoch": 52,
+      "train_loss": 0.07820471860468388
+    },
+    {
+      "epoch": 53,
+      "train_loss": 0.07966530602425337
+    },
+    {
+      "epoch": 54,
+      "train_loss": 0.08327460661530495
+    },
+    {
+      "epoch": 55,
+      "train_loss": 0.07195098605006933
+    },
+    {
+      "epoch": 56,
+      "train_loss": 0.0755443430505693
+    },
+    {
+      "epoch": 57,
+      "train_loss": 0.07239851485937834
+    },
+    {
+      "epoch": 58,
+      "train_loss": 0.07811034806072711
+    },
+    {
+      "epoch": 59,
+      "train_loss": 0.07638302315026521
+    },
+    {
+      "epoch": 60,
+      "train_loss": 0.07131379526108503,
+      "val_accuracy": {
+        "1": 0.8820296999007936,
+        "2": 0.8802005828373016,
+        "4": 0.8765578497023809,
+        "8": 0.8717602926587301,
+        "16": 0.8651336185515873,
+        "32": 0.8613513764880952
+      },
+      "val_score": 0.8728389033564814
+    }
+  ]
+}

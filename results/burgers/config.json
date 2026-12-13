@@ -1,0 +1,12 @@
+{
+  "command": "burgers",
+  "seed": 42,
+  "torch": "2.7.1+cu118",
+  "numpy": "2.3.5",
+  "fine": 512,
+  "train": 96,
+  "samples": 32,
+  "epochs": 160,
+  "viscosity": 0.003,
+  "fraction": 0.25
+}

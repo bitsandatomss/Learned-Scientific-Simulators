@@ -1,0 +1,65 @@
+{
+  "system": "eca",
+  "rules": [
+    0,
+    22,
+    30,
+    54,
+    90,
+    110,
+    184,
+    250
+  ],
+  "mode": "general",
+  "train_n": 12,
+  "val_n": 6,
+  "test_n": 6,
+  "steps": 24,
+  "size": 63,
+  "ood_size": 95,
+  "train_density": [
+    0.25,
+    0.75
+  ],
+  "test_density": [
+    0.25,
+    0.75
+  ],
+  "ood_density": [
+    0.1,
+    0.9
+  ],
+  "seed": 0,
+  "model": {
+    "arch": "conv",
+    "hidden": 64,
+    "depth": 3,
+    "kernel": 5,
+    "rule_embedding": 64,
+    "dropout": 0.0,
+    "groups": 4
+  },
+  "train": {
+    "epochs": 15,
+    "batch_size": 64,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "rollout_k": 6,
+    "batches_per_epoch": 8,
+    "grad_clip": 1.0,
+    "device": "auto",
+    "seed": 0,
+    "val_every": 5,
+    "log_every": 10
+  },
+  "horizons": [
+    1,
+    4,
+    8,
+    16,
+    24
+  ],
+  "device": "auto",
+  "out_dir": "results/smoke_atlas_ood",
+  "save_models": false
+}

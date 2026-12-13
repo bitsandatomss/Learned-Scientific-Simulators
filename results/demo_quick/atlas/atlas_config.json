@@ -1,0 +1,67 @@
+{
+  "system": "eca",
+  "rules": [
+    0,
+    22,
+    30,
+    54,
+    90,
+    110,
+    184,
+    250
+  ],
+  "mode": "general",
+  "train_n": 16,
+  "val_n": 8,
+  "test_n": 10,
+  "steps": 32,
+  "size": 63,
+  "ood_size": null,
+  "train_density": [
+    0.25,
+    0.75
+  ],
+  "test_density": [
+    0.25,
+    0.75
+  ],
+  "ood_density": [
+    0.1,
+    0.9
+  ],
+  "seed": 7,
+  "model": {
+    "arch": "conv",
+    "hidden": 64,
+    "depth": 3,
+    "kernel": 5,
+    "rule_embedding": 64,
+    "dropout": 0.0,
+    "groups": 4
+  },
+  "train": {
+    "epochs": 40,
+    "batch_size": 64,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "rollout_k": 6,
+    "batches_per_epoch": 16,
+    "grad_clip": 1.0,
+    "device": "auto",
+    "seed": 7,
+    "val_every": 10,
+    "log_every": 0
+  },
+  "horizons": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    32
+  ],
+  "device": "auto",
+  "out_dir": "results\\demo_quick\\atlas",
+  "save_models": false
+}

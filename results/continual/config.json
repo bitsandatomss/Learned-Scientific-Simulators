@@ -1,0 +1,16 @@
+{
+  "command": "continual",
+  "seed": 42,
+  "torch": "2.7.1+cu118",
+  "numpy": "2.3.5",
+  "rounds": 12,
+  "queries": 4,
+  "batch": 32,
+  "horizon": 8,
+  "rules": [
+    30,
+    90,
+    110,
+    30
+  ]
+}
